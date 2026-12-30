@@ -1829,6 +1829,18 @@
   {
    "fields": [
     {
+     "name": "pData"
+    }
+   ],
+   "jniAccessible": true,
+   "type": "sun.java2d.pipe.ShapeSpanIterator"
+  },
+  {
+   "type": "java.awt.event.WindowFocusListener[]"
+  },
+  {
+   "fields": [
+    {
      "name": "FMTPTR_A8"
     },
     {
