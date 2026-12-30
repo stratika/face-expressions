@@ -14,7 +14,7 @@ public final class Main {
         desktop();
         List<Face> faces;
         // Demo.java packs the faces into the program, so that it runs in any folder
-        try (InputStream packed = Main.class.getResourceAsStream("/live-faces/faces.zip")) {
+        try (InputStream packed = Main.class.getResourceAsStream("/face-expressions/faces.zip")) {
             if (args.length == 0 && packed != null) {
                 faces = Face.load(packed);
             } else {

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>faces</groupId>
-  <artifactId>live-faces</artifactId>
+  <groupId>faceexpressions</groupId>
+  <artifactId>face-expressions</artifactId>
   <version>1.0</version>
-  <name>Live Faces</name>
+  <name>Face Expressions</name>
   <licenses>
     <license><name>Apache License, Version 2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0.txt</url></license>
   </licenses>

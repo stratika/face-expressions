@@ -18,8 +18,8 @@
 //SOURCES src/main/java/faces/Main.java
 //SOURCES src/main/java/faces/School.java
 //SOURCES src/main/java/faces/Window.java
-//FILES live-faces/faces.zip=data/faces.zip
-//FILES live-faces/LICENSES.md=LICENSES.md
+//FILES face-expressions/faces.zip=data/faces.zip
+//FILES face-expressions/LICENSES.md=LICENSES.md
 //RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -Xmx3g -XX:MaxDirectMemorySize=6g
 
 /** Opens the demo with JBang: "jbang Demo.java". */

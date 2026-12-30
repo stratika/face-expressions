@@ -1,4 +1,4 @@
-# Live Faces
+# Face Expressions
 
 Watch a neural network learn, from nothing, to tell what expression a face shows. It trains on your GPU while you look, in Java, with [jitNN](https://github.com/beestream-ai/jitNN) on [TornadoVM](https://www.tornadovm.org).
 
@@ -14,7 +14,7 @@ Watch a neural network learn, from nothing, to tell what expression a face shows
 Needs JBang (which fetches Java 25 if needed) or Java 25 and Maven, and a GPU that TornadoVM supports. Tried on a Mac with an M4 Pro (Metal) and on Linux with an RTX 5080 Laptop (CUDA).
 
 ```bash
-jbang livefaces@stratika/live-faces
+jbang face-expressions@stratika/face-expressions
 ```
 
 In a clone: `jbang Demo.java`, or, with Maven instead of [JBang](https://www.jbang.dev), `mvn`.

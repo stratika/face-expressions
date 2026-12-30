@@ -46,7 +46,7 @@ final class Window extends JFrame {
     private int page;
 
     Window(List<Face> faces) {
-        super("Live Faces");
+        super("Face Expressions");
         asked = faces.stream().filter(Face::unseen).toList();
         school = new School(faces, n -> SwingUtilities.invokeLater(() -> show(n)), t -> SwingUtilities.invokeLater(() -> {
             t.printStackTrace();
