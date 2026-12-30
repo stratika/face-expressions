@@ -56,14 +56,14 @@ python3 tools/pytorch_bench.py 3 11 12 13
 
 On the Mac they are about equal. PyTorch's network is a little faster; preparing the pictures costs it more, on the GPU, than jitNN's app needs on the processor. `torch.compile` made it slower here (28.5 s a lesson).
 
-| NVIDIA RTX 5080 Laptop, 4 starts | jitNN 0.3.0 (CUDA) | PyTorch 2.14.1 (CUDA 13.0) | PyTorch, `torch.compile`, 2 starts |
+| NVIDIA RTX 4090, 4 starts | jitNN 0.3.0 (CUDA) | PyTorch 2.14.1 (CUDA 13.0) | PyTorch, `torch.compile`, 2 starts |
 |---|---|---|---|
-| Right after the lesson | 91.6 to 93.8% | 91.0 to 94.9% | 93.0 to 93.8% |
-| Lesson of 600 steps | 2.9 to 3.0 s | 2.0 s | 1.7 to 1.8 s |
-| One step | 4.3 to 4.4 ms | 3.2 to 3.3 ms | 2.7 to 2.9 ms |
-| of which the network alone | 3.2 to 3.5 ms | 3.2 ms | 2.7 ms |
+| Right after the lesson | 90.7 to 93.3% | 88.8 to 94.4% | 94.9% |
+| Lesson of 600 steps | 2.4 s | 1.3 s | 1.1 s |
+| One step | 3.5 ms | 2.1 ms | 1.8 ms |
+| of which the network alone | 2.6 ms | 2.1 ms | 1.7 ms |
 
-On the NVIDIA GPU PyTorch needs about a third less time for the whole lesson. The networks themselves take nearly the same time; most of the difference is that the app prepares its pictures on the processor (about 1 ms a step) and the PyTorch version on the GPU. jitNN used its own generated convolutions here, PyTorch NVIDIA's cuDNN.
+On the RTX 4090 PyTorch needs about half the time. Part of the difference is that the app prepares its pictures on the processor (about 0.9 ms a step) and the PyTorch version on the GPU; PyTorch's network is also about 20% faster. `torch.compile` needed about 9 s to get ready the first time, which is not in the table. The network is small and does not keep such a GPU busy, so a larger one may compare differently.
 
 ## How it works
 
