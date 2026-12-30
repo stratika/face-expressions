@@ -45,6 +45,33 @@
           "parameterTypes": [
             "int"
           ]
+        },
+        {
+          "name": "handlePrintFiles",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        },
+        {
+          "name": "handleOpenFiles",
+          "parameterTypes": [
+            "java.util.List",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "handleOpenURI",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -60,6 +87,19 @@
             "boolean",
             "boolean"
           ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "defaultMenuBar"
         }
       ]
     },
@@ -366,6 +406,75 @@
         {
           "name": "getRGB",
           "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "float[]",
+            "float"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "float",
+            "float",
+            "float"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
         }
       ]
     },
@@ -381,6 +490,31 @@
             "int",
             "int"
           ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.awt.DisplayMode"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "size"
         }
       ]
     },
@@ -395,6 +529,12 @@
             "int",
             "int",
             "int"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
           ]
         }
       ]
@@ -500,6 +640,15 @@
         {
           "name": "getButtonDownMasks",
           "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Component",
+            "int",
+            "long",
+            "int"
+          ]
         }
       ]
     },
@@ -591,6 +740,25 @@
             "float[]",
             "int"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Shape"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int"
+          ]
         }
       ]
     },
@@ -628,6 +796,18 @@
             "double",
             "double"
           ]
+        },
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -649,6 +829,18 @@
             "float",
             "float"
           ]
+        },
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -664,6 +856,49 @@
             "double",
             "double"
           ]
+        },
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "java.awt.geom.Rectangle2D"
+          ]
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "width"
+        },
+        {
+          "name": "height"
         }
       ]
     },
@@ -691,6 +926,46 @@
         },
         {
           "name": "<init>",
+          "parameterTypes": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ]
+        },
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "java.awt.geom.Rectangle2D"
+          ]
+        },
+        {
+          "name": "setRect",
           "parameterTypes": [
             "float",
             "float",
@@ -738,6 +1013,84 @@
             "int",
             "int"
           ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": [
+            "java.awt.image.ImageObserver"
+          ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": [
+            "java.awt.image.ImageObserver"
+          ]
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "isAlphaPremultiplied",
+          "parameterTypes": []
+        },
+        {
+          "name": "setRGB",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.awt.image.ImageObserver"
+          ]
+        },
+        {
+          "name": "getProperty",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "java.awt.image.IndexColorModel"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.ColorModel",
+            "java.awt.image.WritableRaster",
+            "boolean",
+            "java.util.Hashtable"
+          ]
         }
       ]
     },
@@ -774,6 +1127,46 @@
         {
           "name": "getRGBdefault",
           "parameterTypes": []
+        },
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "isAlphaPremultiplied",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int[]",
+            "java.awt.color.ColorSpace",
+            "boolean",
+            "boolean",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int"
+          ]
         }
       ]
     },
@@ -795,6 +1188,96 @@
         },
         {
           "name": "transparent_index"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "byte[]",
+            "byte[]",
+            "byte[]",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "byte[]",
+            "byte[]",
+            "byte[]",
+            "byte[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "byte[]",
+            "byte[]",
+            "byte[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "byte[]",
+            "int",
+            "boolean",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "byte[]",
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int[]",
+            "int",
+            "int",
+            "java.math.BigInteger"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int[]",
+            "int",
+            "boolean",
+            "int",
+            "int"
+          ]
         }
       ]
     },
@@ -843,6 +1326,9 @@
         },
         {
           "name": "width"
+        },
+        {
+          "name": "numBands"
         }
       ],
       "methods": [
@@ -867,6 +1353,67 @@
             "int[]",
             "java.awt.image.DataBuffer"
           ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "float[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "getPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "double[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "double[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "float[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
         }
       ]
     },
@@ -885,6 +1432,65 @@
         },
         {
           "name": "maxBitSize"
+        },
+        {
+          "name": "scanlineStride"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]",
+            "java.awt.image.DataBuffer"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "getOffset",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
         }
       ]
     },
@@ -910,13 +1516,90 @@
       "type": "java.lang.Float"
     },
     {
-      "type": "java.lang.Integer"
+      "type": "java.lang.Integer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "intValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "longValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "floatValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "doubleValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
     },
     {
-      "type": "java.lang.Number"
+      "type": "java.lang.Number",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "intValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "longValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "floatValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "doubleValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
     },
     {
-      "type": "java.lang.Object"
+      "type": "java.lang.Object",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
     },
     {
       "type": "java.lang.System",
@@ -933,6 +1616,17 @@
           "parameterTypes": [
             "java.lang.String"
           ]
+        },
+        {
+          "name": "getProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -955,6 +1649,49 @@
           "parameterTypes": [
             "java.lang.Object"
           ]
+        },
+        {
+          "name": "size",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "grow",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "grow",
+          "parameterTypes": []
+        },
+        {
+          "name": "nBits",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.util.Collection"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "size"
         }
       ]
     },
@@ -966,6 +1703,57 @@
           "name": "<init>",
           "parameterTypes": [
             "java.lang.String",
+            "java.lang.String",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "sun.util.locale.BaseLocale",
+            "sun.util.locale.LocaleExtensions"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.String",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.String",
+            "java.lang.String",
+            "java.lang.String",
+            "sun.util.locale.LocaleExtensions"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.util.locale.BaseLocale",
+            "sun.util.locale.LocaleExtensions"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "java.lang.String",
             "java.lang.String"
           ]
@@ -1021,6 +1809,14 @@
         {
           "name": "notifyToolkitThreadFree",
           "parameterTypes": []
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1069,6 +1865,33 @@
         {
           "name": "type"
         }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferByte",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferByte",
+            "java.awt.Rectangle",
+            "java.awt.Point",
+            "sun.awt.image.ByteComponentRaster"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.Point"
+          ]
+        }
       ]
     },
     {
@@ -1090,6 +1913,33 @@
         {
           "name": "type"
         }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferInt",
+            "java.awt.Rectangle",
+            "java.awt.Point",
+            "sun.awt.image.IntegerComponentRaster"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferInt",
+            "java.awt.Point"
+          ]
+        }
       ]
     },
     {
@@ -1102,6 +1952,25 @@
             "java.lang.String",
             "java.lang.String"
           ]
+        },
+        {
+          "name": "getFontPath",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "populateFontFileNameMap",
+          "parameterTypes": [
+            "java.util.HashMap",
+            "java.util.HashMap",
+            "java.util.HashMap",
+            "java.util.Locale"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1114,6 +1983,41 @@
           "parameterTypes": [
             "int"
           ]
+        },
+        {
+          "name": "canDisplay",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "canDisplay",
+          "parameterTypes": [
+            "char"
+          ]
+        },
+        {
+          "name": "charToGlyph",
+          "parameterTypes": [
+            "char"
+          ]
+        },
+        {
+          "name": "charToGlyphRaw",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "charToVariationGlyphRaw",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1149,6 +2053,71 @@
           "parameterTypes": [
             "int"
           ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "canDisplay",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "sun.font.FontStrikeDesc",
+            "boolean"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "sun.font.FontStrikeDesc"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "java.awt.Font"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.awt.geom.AffineTransform",
+            "java.awt.geom.AffineTransform",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.awt.geom.AffineTransform",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "charToGlyph",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1161,6 +2130,15 @@
           "parameterTypes": [
             "int"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "disposer"
         }
       ]
     },
@@ -1192,6 +2170,36 @@
         {
           "name": "usePositions"
         }
+      ],
+      "methods": [
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": []
+        },
+        {
+          "name": "usePositions",
+          "parameterTypes": []
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
       ]
     },
     {
@@ -1215,6 +2223,17 @@
             "int",
             "int"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.PhysicalFont",
+            "sun.font.FontStrikeDesc"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1236,6 +2255,10 @@
             "float",
             "float"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
         }
       ]
     },
@@ -1257,6 +2280,64 @@
             "int",
             "int"
           ]
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getMapper",
+          "parameterTypes": []
+        },
+        {
+          "name": "getTableBytes",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "readBlock",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getGlyphPoint",
+          "parameterTypes": [
+            "long",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "init",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "close",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Object",
+            "int",
+            "boolean",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Object",
+            "int",
+            "boolean"
+          ]
         }
       ]
     },
@@ -1268,6 +2349,40 @@
           "name": "readFile",
           "parameterTypes": [
             "java.nio.ByteBuffer"
+          ]
+        },
+        {
+          "name": "getMapper",
+          "parameterTypes": []
+        },
+        {
+          "name": "readBlock",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "close",
+          "parameterTypes": []
+        },
+        {
+          "name": "getBuffer",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Object",
+            "boolean"
           ]
         }
       ]
@@ -1283,16 +2398,50 @@
             "long",
             "long"
           ]
+        },
+        {
+          "name": "addRecord",
+          "parameterTypes": [
+            "java.lang.Object",
+            "sun.java2d.DisposerRecord"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "queue"
         }
       ]
     },
     {
       "type": "sun.java2d.InvalidPipeException",
-      "jniAccessible": true
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
     },
     {
       "type": "sun.java2d.NullSurfaceData",
-      "jniAccessible": true
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
     },
     {
       "type": "sun.java2d.SunGraphics2D",
@@ -1327,6 +2476,40 @@
         },
         {
           "name": "valid"
+        },
+        {
+          "name": "colorModel"
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "java.awt.image.ColorModel"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackableDelegate",
+            "sun.java2d.loops.SurfaceType",
+            "java.awt.image.ColorModel"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State",
+            "sun.java2d.loops.SurfaceType",
+            "java.awt.image.ColorModel"
+          ]
         }
       ]
     },
@@ -1342,6 +2525,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1353,6 +2544,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1381,6 +2580,24 @@
         },
         {
           "name": "Xor"
+        },
+        {
+          "name": "next"
+        }
+      ],
+      "methods": [
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.CompositeType",
+            "java.lang.String"
+          ]
         }
       ]
     },
@@ -1392,6 +2609,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1411,6 +2636,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1422,6 +2655,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1441,6 +2682,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1452,6 +2701,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1471,6 +2728,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1482,6 +2747,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1501,6 +2774,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1512,6 +2793,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1531,6 +2820,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1542,6 +2839,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1561,6 +2866,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1570,6 +2883,29 @@
       "fields": [
         {
           "name": "pNativePrim"
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "int",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "long",
+            "java.lang.String",
+            "int",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1600,6 +2936,14 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1615,6 +2959,23 @@
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
         }
       ]
     },
@@ -1626,6 +2987,14 @@
           "name": "<init>",
           "parameterTypes": [
             "long",
+            "sun.java2d.loops.SurfaceType",
+            "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
             "sun.java2d.loops.SurfaceType"
@@ -1789,6 +3158,32 @@
         },
         {
           "name": "UshortIndexed"
+        },
+        {
+          "name": "next"
+        }
+      ],
+      "methods": [
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "java.lang.String",
+            "sun.awt.image.PixelConverter"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.loops.SurfaceType",
+            "java.lang.String"
+          ]
         }
       ]
     },
@@ -1802,6 +3197,12 @@
             "long",
             "sun.java2d.loops.SurfaceType",
             "sun.java2d.loops.CompositeType",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
             "sun.java2d.loops.SurfaceType"
           ]
         }
@@ -1838,6 +3239,22 @@
         {
           "name": "drawInMTLContext",
           "parameterTypes": []
+        },
+        {
+          "name": "validate",
+          "parameterTypes": [
+            "sun.java2d.metal.MTLSurfaceData"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.lwawt.LWWindowPeer"
+          ]
         }
       ]
     },
@@ -1850,6 +3267,15 @@
         },
         {
           "name": "nativeWidth"
+        },
+        {
+          "name": "width"
+        },
+        {
+          "name": "height"
+        },
+        {
+          "name": "type"
         }
       ],
       "methods": [
@@ -1858,6 +3284,17 @@
           "parameterTypes": [
             "long",
             "sun.java2d.metal.MTLGraphicsConfig"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.metal.MTLLayer",
+            "sun.java2d.metal.MTLGraphicsConfig",
+            "java.awt.image.ColorModel",
+            "int",
+            "int",
+            "int"
           ]
         }
       ]
@@ -1875,6 +3312,22 @@
         {
           "name": "drawInCGLContext",
           "parameterTypes": []
+        },
+        {
+          "name": "validate",
+          "parameterTypes": [
+            "sun.java2d.opengl.CGLSurfaceData"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.lwawt.LWWindowPeer"
+          ]
         }
       ]
     },
@@ -1905,6 +3358,9 @@
         },
         {
           "name": "nativeWidth"
+        },
+        {
+          "name": "type"
         }
       ],
       "methods": [
@@ -1913,6 +3369,14 @@
           "parameterTypes": [
             "long",
             "sun.java2d.opengl.OGLGraphicsConfig"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.opengl.OGLGraphicsConfig",
+            "java.awt.image.ColorModel",
+            "int"
           ]
         }
       ]
@@ -1938,6 +3402,102 @@
         },
         {
           "name": "loy"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "sun.java2d.pipe.Region",
+            "java.awt.Shape",
+            "java.awt.geom.AffineTransform"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "java.awt.Shape",
+            "java.awt.geom.AffineTransform"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "int[]"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "int[]",
+            "sun.java2d.pipe.SpanIterator"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "sun.java2d.pipe.Region",
+            "boolean",
+            "java.awt.Shape",
+            "java.awt.geom.AffineTransform"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "java.awt.Rectangle"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
         }
       ]
     },
@@ -1965,6 +3525,63 @@
           "parameterTypes": [
             "sun.lwawt.macosx.NSEvent"
           ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAWTView",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSurfaceData",
+          "parameterTypes": []
+        },
+        {
+          "name": "deliverResize",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "deliverKeyEvent",
+          "parameterTypes": [
+            "sun.lwawt.macosx.NSEvent"
+          ]
+        },
+        {
+          "name": "deliverWindowDidExposeEvent",
+          "parameterTypes": []
+        },
+        {
+          "name": "initialize",
+          "parameterTypes": [
+            "sun.lwawt.LWWindowPeer",
+            "sun.lwawt.macosx.CPlatformResponder"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "peer"
+        },
+        {
+          "name": "surfaceData"
+        },
+        {
+          "name": "windowLayer"
         }
       ]
     },
@@ -2004,6 +3621,94 @@
         {
           "name": "windowDidBecomeMain",
           "parameterTypes": []
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSurfaceData",
+          "parameterTypes": []
+        },
+        {
+          "name": "orderAboveSiblings",
+          "parameterTypes": []
+        },
+        {
+          "name": "checkBlockingAndOrder",
+          "parameterTypes": []
+        },
+        {
+          "name": "invalidateShadow",
+          "parameterTypes": []
+        },
+        {
+          "name": "deliverWindowClosingEvent",
+          "parameterTypes": []
+        },
+        {
+          "name": "deliverIconify",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "deliverNCMouseDown",
+          "parameterTypes": []
+        },
+        {
+          "name": "windowWillMiniaturize",
+          "parameterTypes": []
+        },
+        {
+          "name": "windowWillEnterFullScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "windowDidEnterFullScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "windowWillExitFullScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "windowDidExitFullScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "initialize",
+          "parameterTypes": [
+            "java.awt.Window",
+            "sun.lwawt.LWWindowPeer",
+            "sun.lwawt.PlatformWindow"
+          ]
+        },
+        {
+          "name": "isActive",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "isZoomed"
+        },
+        {
+          "name": "target"
+        },
+        {
+          "name": "peer"
+        },
+        {
+          "name": "contentView"
         }
       ]
     },
@@ -2013,6 +3718,22 @@
       "methods": [
         {
           "name": "installToolkitThreadInJava",
+          "parameterTypes": []
+        },
+        {
+          "name": "systemColorsChanged",
+          "parameterTypes": []
+        },
+        {
+          "name": "doEquals",
+          "parameterTypes": [
+            "java.lang.Object",
+            "java.lang.Object",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "<init>",
           "parameterTypes": []
         }
       ]
@@ -2036,6 +3757,47 @@
             "double",
             "int"
           ]
+        },
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "short",
+            "java.lang.String",
+            "java.lang.String"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "type"
+        },
+        {
+          "name": "modifierFlags"
+        },
+        {
+          "name": "clickCount"
+        },
+        {
+          "name": "buttonNumber"
+        },
+        {
+          "name": "keyCode"
+        },
+        {
+          "name": "characters"
+        },
+        {
+          "name": "charactersIgnoringModifiers"
         }
       ]
     },
@@ -2636,6 +4398,3777 @@
         {
           "name": "writeReplace",
           "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.apple.eawt.FullScreenHandler",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "handleFullScreenEventFromNative",
+          "parameterTypes": [
+            "java.awt.Window",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.apple.eawt.event.GestureHandler",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "handleGestureFromNative",
+          "parameterTypes": [
+            "java.awt.Window",
+            "int",
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.apple.laf.ScreenMenu",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "invokeOpenLater",
+          "parameterTypes": []
+        },
+        {
+          "name": "invokeMenuClosing",
+          "parameterTypes": []
+        },
+        {
+          "name": "handleItemTargeted",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "handleMouseEvent",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "long"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "javax.swing.JMenu"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Component",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "isVisible",
+          "parameterTypes": []
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": []
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "boolean",
+            "java.awt.event.FocusEvent$Cause"
+          ]
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "java.awt.event.FocusEvent$Cause"
+          ]
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "getAccessibleContext",
+          "parameterTypes": []
+        },
+        {
+          "name": "isFocusTraversable",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleIndexInParent",
+          "parameterTypes": []
+        },
+        {
+          "name": "size",
+          "parameterTypes": []
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintWriter"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintStream",
+            "int"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": []
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintWriter",
+            "int"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintStream"
+          ]
+        },
+        {
+          "name": "validate",
+          "parameterTypes": []
+        },
+        {
+          "name": "bounds",
+          "parameterTypes": []
+        },
+        {
+          "name": "isEnabled",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "peer"
+        },
+        {
+          "name": "parent"
+        },
+        {
+          "name": "width"
+        },
+        {
+          "name": "height"
+        },
+        {
+          "name": "valid"
+        },
+        {
+          "name": "name"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Composite",
+      "jniAccessible": true
+    },
+    {
+      "type": "java.awt.Container",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintWriter",
+            "int"
+          ]
+        },
+        {
+          "name": "list",
+          "parameterTypes": [
+            "java.io.PrintStream",
+            "int"
+          ]
+        },
+        {
+          "name": "validate",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Dimension",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "width"
+        },
+        {
+          "name": "height"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Font",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getFont2D",
+          "parameterTypes": []
+        },
+        {
+          "name": "canDisplay",
+          "parameterTypes": [
+            "char"
+          ]
+        },
+        {
+          "name": "canDisplay",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.Font2D"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.AttributeValues",
+            "java.lang.String",
+            "int",
+            "boolean",
+            "sun.font.Font2DHandle"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.util.Map"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "int",
+            "float",
+            "boolean",
+            "sun.font.Font2DHandle"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.io.File",
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "int",
+            "float"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "size"
+        },
+        {
+          "name": "peer"
+        },
+        {
+          "name": "pData"
+        },
+        {
+          "name": "values"
+        },
+        {
+          "name": "hash"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Graphics",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.GraphicsEnvironment",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "isHeadless",
+          "parameterTypes": []
+        },
+        {
+          "name": "registerFont",
+          "parameterTypes": [
+            "java.awt.Font"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Point",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getY",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.Window",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getFocusOwner",
+          "parameterTypes": []
+        },
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "getAccessibleContext",
+          "parameterTypes": []
+        },
+        {
+          "name": "init",
+          "parameterTypes": [
+            "java.awt.GraphicsConfiguration"
+          ]
+        },
+        {
+          "name": "isActive",
+          "parameterTypes": []
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Window"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Frame"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.GraphicsConfiguration"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Window",
+            "java.awt.GraphicsConfiguration"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "state"
+        },
+        {
+          "name": "shape"
+        },
+        {
+          "name": "type"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.color.CMMException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.color.ColorSpace",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getInstance",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "type"
+        },
+        {
+          "name": "numComponents"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.datatransfer.Transferable",
+      "jniAccessible": true
+    },
+    {
+      "type": "java.awt.geom.Rectangle2D",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "java.awt.geom.Rectangle2D"
+          ]
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.image.ComponentColorModel",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "int[]",
+            "boolean",
+            "boolean",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "boolean",
+            "boolean",
+            "int",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.image.DataBuffer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getElem",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getElem",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "setElem",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "setElem",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "getOffset",
+          "parameterTypes": []
+        },
+        {
+          "name": "getOffsets",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State",
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.java2d.StateTrackable$State",
+            "int",
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "offset"
+        },
+        {
+          "name": "size"
+        },
+        {
+          "name": "offsets"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.image.DirectColorModel",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getRGB",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "boolean",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.image.PackedColorModel",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int",
+            "boolean",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.color.ColorSpace",
+            "int",
+            "int[]",
+            "int",
+            "boolean",
+            "int",
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "scaleFactors"
+        }
+      ]
+    },
+    {
+      "type": "java.awt.image.WritableRaster",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "java.awt.image.Raster"
+          ]
+        },
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "int",
+            "int",
+            "java.awt.image.Raster"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "double[]"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "float[]"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBuffer",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBuffer",
+            "java.awt.Rectangle",
+            "java.awt.Point",
+            "java.awt.image.WritableRaster"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.peer.ComponentPeer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "java.awt.Component",
+            "boolean",
+            "boolean",
+            "long",
+            "java.awt.event.FocusEvent$Cause"
+          ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.print.PageFormat",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getOrientation",
+          "parameterTypes": []
+        },
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableY",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPaper",
+          "parameterTypes": []
+        },
+        {
+          "name": "setPaper",
+          "parameterTypes": [
+            "java.awt.print.Paper"
+          ]
+        },
+        {
+          "name": "setOrientation",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.print.Pageable",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getNumberOfPages",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPageFormat",
+          "parameterTypes": [
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.print.Paper",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableY",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableHeight",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableX",
+          "parameterTypes": []
+        },
+        {
+          "name": "getImageableWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "setImageableArea",
+          "parameterTypes": [
+            "double",
+            "double",
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "double",
+            "double"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.awt.print.Printable",
+      "jniAccessible": true
+    },
+    {
+      "type": "java.awt.print.PrinterAbortException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.awt.print.PrinterJob",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getPageFormat",
+          "parameterTypes": [
+            "javax.print.attribute.PrintRequestAttributeSet"
+          ]
+        },
+        {
+          "name": "getJobName",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.IllegalArgumentException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.IllegalStateException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.NoSuchMethodException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.OutOfMemoryError",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Runnable",
+      "jniAccessible": true
+    },
+    {
+      "type": "java.lang.RuntimeException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable",
+            "boolean",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.String",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "length",
+          "parameterTypes": []
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "java.lang.CharSequence"
+          ]
+        },
+        {
+          "name": "transform",
+          "parameterTypes": [
+            "java.util.function.Function"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.StringBuilder"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "char[]",
+            "int",
+            "int",
+            "java.lang.Void"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.AbstractStringBuilder",
+            "java.lang.Void"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.nio.charset.Charset",
+            "byte[]",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "int",
+            "int",
+            "java.nio.charset.Charset"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "java.nio.charset.Charset"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.StringBuffer"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "byte"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "char[]",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "char[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "int",
+            "int",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int[]",
+            "int",
+            "int"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "hash"
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Throwable",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable",
+            "boolean",
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.nio.ByteBuffer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "reset",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "position",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "array",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "byte[]",
+            "long",
+            "int",
+            "java.lang.foreign.MemorySegment"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "java.lang.foreign.MemorySegment"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "byte[]",
+            "int",
+            "java.lang.foreign.MemorySegment"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "offset"
+        }
+      ]
+    },
+    {
+      "type": "java.text.AttributedString",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "length",
+          "parameterTypes": []
+        },
+        {
+          "name": "addAttribute",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator$Attribute",
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "addAttribute",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator$Attribute",
+            "java.lang.Object",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.util.Map"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator",
+            "int",
+            "int",
+            "java.text.AttributedCharacterIterator$Attribute[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.text.AttributedCharacterIterator"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "text"
+        }
+      ]
+    },
+    {
+      "type": "java.util.List",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "size",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.util.Map",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "size",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "values",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.Accessible",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getAccessibleContext",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleAction",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getAccessibleActionCount",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleActionDescription",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "doAccessibleAction",
+          "parameterTypes": [
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleComponent",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "isVisible",
+          "parameterTypes": []
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": []
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "isFocusTraversable",
+          "parameterTypes": []
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "isEnabled",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "setSize",
+          "parameterTypes": [
+            "java.awt.Dimension"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleContext",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getAccessibleComponent",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleParent",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleIndexInParent",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleName",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleDescription",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleRole",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleAction",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleText",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleEditableText",
+          "parameterTypes": []
+        },
+        {
+          "name": "getAccessibleValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleEditableText",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getTextRange",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleRole",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleState",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "EXPANDED"
+        },
+        {
+          "name": "SELECTABLE"
+        },
+        {
+          "name": "SHOWING"
+        },
+        {
+          "name": "VERTICAL"
+        },
+        {
+          "name": "HORIZONTAL"
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleText",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getSelectedText",
+          "parameterTypes": []
+        },
+        {
+          "name": "getCharCount",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "javax.accessibility.AccessibleValue",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getCurrentAccessibleValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "getMinimumAccessibleValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "getMaximumAccessibleValue",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "javax.imageio.IIOException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.Throwable"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.awt.CGraphicsEnvironment",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "_displayReconfiguration",
+          "parameterTypes": [
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "init",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.awt.datatransfer.DataTransferer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "convertData",
+          "parameterTypes": [
+            "java.lang.Object",
+            "java.awt.datatransfer.Transferable",
+            "long",
+            "java.util.Map",
+            "boolean"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.awt.image.BytePackedRaster",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "setRect",
+          "parameterTypes": [
+            "int",
+            "int",
+            "java.awt.image.Raster"
+          ]
+        },
+        {
+          "name": "getPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "setPixels",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int",
+            "int[]"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferByte",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferByte",
+            "java.awt.Rectangle",
+            "java.awt.Point",
+            "sun.awt.image.BytePackedRaster"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "dataBitOffset"
+        },
+        {
+          "name": "scanlineStride"
+        },
+        {
+          "name": "pixelBitStride"
+        },
+        {
+          "name": "data"
+        },
+        {
+          "name": "type"
+        }
+      ]
+    },
+    {
+      "type": "sun.awt.image.ImageFormatException",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.awt.image.ShortComponentRaster",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferUShort",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.Point"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.SampleModel",
+            "java.awt.image.DataBufferUShort",
+            "java.awt.Rectangle",
+            "java.awt.Point",
+            "sun.awt.image.ShortComponentRaster"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "dataOffsets"
+        },
+        {
+          "name": "scanlineStride"
+        },
+        {
+          "name": "pixelStride"
+        },
+        {
+          "name": "data"
+        },
+        {
+          "name": "type"
+        }
+      ]
+    },
+    {
+      "type": "sun.font.CFont",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getWidth",
+          "parameterTypes": []
+        },
+        {
+          "name": "getMapper",
+          "parameterTypes": []
+        },
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "java.awt.Font"
+          ]
+        },
+        {
+          "name": "getTableBytes",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getGlyphMetrics",
+          "parameterTypes": [
+            "long",
+            "int",
+            "java.awt.geom.Point2D$Float"
+          ]
+        },
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.CFont",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.font.CStrike",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getGlyphMetrics",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getNativeStrikePtr",
+          "parameterTypes": []
+        },
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.CFont",
+            "sun.font.FontStrikeDesc"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.font.FontUtilities",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getFont2D",
+          "parameterTypes": [
+            "java.awt.Font"
+          ]
+        },
+        {
+          "name": "debugFonts",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "debugFonts"
+        }
+      ]
+    },
+    {
+      "type": "sun.font.GlyphLayout$GVData",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "init",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "grow",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "grow",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "_count"
+        },
+        {
+          "name": "_flags"
+        },
+        {
+          "name": "_glyphs"
+        },
+        {
+          "name": "_positions"
+        },
+        {
+          "name": "_indices"
+        }
+      ]
+    },
+    {
+      "type": "sun.font.StandardGlyphVector",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getGlyphMetrics",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.awt.font.GlyphVector"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "java.lang.Object"
+          ]
+        },
+        {
+          "name": "copy",
+          "parameterTypes": []
+        },
+        {
+          "name": "init",
+          "parameterTypes": [
+            "java.awt.Font",
+            "char[]",
+            "int",
+            "int",
+            "java.awt.font.FontRenderContext",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.awt.font.FontRenderContext",
+            "int[]",
+            "float[]",
+            "int[]",
+            "int"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "char[]",
+            "int",
+            "int",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "char[]",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.lang.String",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "java.text.CharacterIterator",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Font",
+            "int[]",
+            "java.awt.font.FontRenderContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.font.GlyphVector",
+            "java.awt.font.FontRenderContext"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "glyphs"
+        },
+        {
+          "name": "positions"
+        }
+      ]
+    },
+    {
+      "type": "sun.font.StandardGlyphVector$GlyphTransformInfo",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getStrike",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "equals",
+          "parameterTypes": [
+            "sun.font.StandardGlyphVector$GlyphTransformInfo"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.StandardGlyphVector"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.font.StandardGlyphVector",
+            "sun.font.StandardGlyphVector$GlyphTransformInfo"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "indices"
+        },
+        {
+          "name": "transforms"
+        }
+      ]
+    },
+    {
+      "type": "sun.java2d.OSXOffScreenSurfaceData",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "xorSurfacePixels",
+          "parameterTypes": [
+            "sun.java2d.SunGraphics2D",
+            "java.awt.image.BufferedImage",
+            "int",
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "syncFromCustom",
+          "parameterTypes": []
+        },
+        {
+          "name": "syncToCustom",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.image.BufferedImage",
+            "sun.java2d.loops.SurfaceType"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "lock"
+        }
+      ]
+    },
+    {
+      "type": "sun.java2d.metal.MTLGraphicsConfig",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "sun.awt.CGraphicsDevice",
+            "long",
+            "int",
+            "sun.java2d.pipe.hw.ContextCapabilities"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "context"
+        }
+      ]
+    },
+    {
+      "type": "sun.java2d.opengl.OGLGraphicsConfig",
+      "jniAccessible": true
+    },
+    {
+      "type": "sun.lwawt.LWComponentPeer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "isVisible",
+          "parameterTypes": []
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "java.awt.Component",
+            "boolean",
+            "boolean",
+            "long",
+            "java.awt.event.FocusEvent$Cause"
+          ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "initialize",
+          "parameterTypes": []
+        },
+        {
+          "name": "isEnabled",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Component",
+            "sun.lwawt.PlatformComponent"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "target"
+        },
+        {
+          "name": "bounds"
+        },
+        {
+          "name": "region"
+        },
+        {
+          "name": "delegate"
+        },
+        {
+          "name": "fDropTarget"
+        },
+        {
+          "name": "platformComponent"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.LWWindowPeer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "setBoundsPrivate",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getSurfaceData",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Window",
+            "sun.lwawt.PlatformComponent",
+            "sun.lwawt.PlatformWindow",
+            "sun.lwawt.LWWindowPeer$PeerType"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "surfaceData"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.PlatformComponent",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "initialize",
+          "parameterTypes": [
+            "sun.lwawt.PlatformWindow"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CAccessibility",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getFocusOwner",
+          "parameterTypes": [
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleComponent",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleContext",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleComponent",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "isFocusTraversable",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleParent",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleIndexInParent",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "isAccessibleChildSelected",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleName",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleDescription",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleRole",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleRole",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "getAccessibleAction",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleText",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleValue",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibility",
+          "parameterTypes": [
+            "java.lang.String[]"
+          ]
+        },
+        {
+          "name": "ax_getAccessibleSelection",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleContext",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "accessibilityHitTest",
+          "parameterTypes": [
+            "java.awt.Container",
+            "float",
+            "float"
+          ]
+        },
+        {
+          "name": "requestSelection",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleRoleDisplayString",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getInitialAttributeStates",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getTableRowChildrenAndRoles",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "boolean",
+            "int"
+          ]
+        },
+        {
+          "name": "getChildrenAndRoles",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "getChildrenAndRolesRecursive",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "boolean",
+            "int"
+          ]
+        },
+        {
+          "name": "getAccessibleCurrentAccessible",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleComboboxValue",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getCurrentAccessiblePopupMenu",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getTableInfo",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int"
+          ]
+        },
+        {
+          "name": "getTableSelectedInfo",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int"
+          ]
+        },
+        {
+          "name": "getAWTView",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "isTreeRootVisible",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleActionCount",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleAction",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getAccessibleActionDescription",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleAction",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "doAccessibleAction",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleAction",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "addAccessibleSelection",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleContext",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getCharCount",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleText",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getCurrentAccessibleValue",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleValue",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getMinimumAccessibleValue",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getMaximumAccessibleValue",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "contains",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleContext",
+            "javax.accessibility.AccessibleState",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "isEnabled",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getSize",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleComponent",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CAccessible",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getAccessibleContext",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSwingAccessible",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "getCAccessible",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CAccessibleText",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getAccessibleEditableText",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getSelectedText",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getLineNumberForIndex",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "int"
+          ]
+        },
+        {
+          "name": "getLineNumberForIndex",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int"
+          ]
+        },
+        {
+          "name": "setSelectedText",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setSelectedTextRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getCharacterIndexAtPosition",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getSelectedTextRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getVisibleCharacterRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "getVisibleCharacterRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getLineNumberForInsertionPoint",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "getLineNumberForInsertionPoint",
+          "parameterTypes": [
+            "javax.accessibility.Accessible"
+          ]
+        },
+        {
+          "name": "getRangeForLine",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int"
+          ]
+        },
+        {
+          "name": "getRangeForLine",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "int"
+          ]
+        },
+        {
+          "name": "getRangeForIndex",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int"
+          ]
+        },
+        {
+          "name": "getBoundsForRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getStringForRange",
+          "parameterTypes": [
+            "javax.accessibility.Accessible",
+            "java.awt.Component",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "getTextRange",
+          "parameterTypes": [
+            "javax.accessibility.AccessibleEditableText",
+            "int",
+            "int",
+            "java.awt.Component"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CCheckboxMenuItem",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "handleAction",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.CheckboxMenuItem"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CClipboard",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "notifyChanged",
+          "parameterTypes": []
+        },
+        {
+          "name": "notifyLostOwnership",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CDragSourceContextPeer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "dragMouseMoved",
+          "parameterTypes": [
+            "int",
+            "int",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "resetHovering",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.dnd.DragGestureEvent"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "fDragImage"
+        },
+        {
+          "name": "fDragImageOffset"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CDropTargetContextPeer",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getDropTargetContextPeer",
+          "parameterTypes": []
+        },
+        {
+          "name": "newData",
+          "parameterTypes": [
+            "long",
+            "byte[]"
+          ]
+        },
+        {
+          "name": "transferFailed",
+          "parameterTypes": [
+            "long"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CFileDialog",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "requestFocus",
+          "parameterTypes": [
+            "java.awt.Component",
+            "boolean",
+            "boolean",
+            "long",
+            "java.awt.event.FocusEvent$Cause"
+          ]
+        },
+        {
+          "name": "getLocationOnScreen",
+          "parameterTypes": []
+        },
+        {
+          "name": "paint",
+          "parameterTypes": [
+            "java.awt.Graphics"
+          ]
+        },
+        {
+          "name": "queryFilenameFilter",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.FileDialog"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "target"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CInputMethod",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "insertText",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "startIMUpdate",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "selectPreviousGlyph",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispatchText",
+          "parameterTypes": [
+            "int",
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "unmarkText",
+          "parameterTypes": []
+        },
+        {
+          "name": "hasMarkedText",
+          "parameterTypes": []
+        },
+        {
+          "name": "attributedSubstringFromRange",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "selectedRange",
+          "parameterTypes": []
+        },
+        {
+          "name": "markedRange",
+          "parameterTypes": []
+        },
+        {
+          "name": "firstRectForCharacterRange",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "characterIndexForPoint",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "addAttribute",
+          "parameterTypes": [
+            "boolean",
+            "boolean",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "deactivate",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "isActive"
+        },
+        {
+          "name": "fCurrentText"
+        },
+        {
+          "name": "fCurrentTextLength"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CMenuItem",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "handleAction",
+          "parameterTypes": [
+            "long",
+            "int"
+          ]
+        },
+        {
+          "name": "initialize",
+          "parameterTypes": [
+            "java.awt.MenuItem"
+          ]
+        },
+        {
+          "name": "isEnabled",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.MenuItem"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CPlatformComponent",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getPointer",
+          "parameterTypes": []
+        },
+        {
+          "name": "initialize",
+          "parameterTypes": [
+            "sun.lwawt.PlatformWindow"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CPrinterDialog",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Frame",
+            "sun.lwawt.macosx.CPrinterJob"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "fPrinterJob"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CPrinterJob",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getPageFormat",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "getPageFormatArea",
+          "parameterTypes": [
+            "java.awt.print.PageFormat"
+          ]
+        },
+        {
+          "name": "setPageRangeAttribute",
+          "parameterTypes": [
+            "int",
+            "int",
+            "boolean"
+          ]
+        },
+        {
+          "name": "setCopiesAttribute",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "completePrintLoop",
+          "parameterTypes": [
+            "java.lang.Throwable"
+          ]
+        },
+        {
+          "name": "setPrintToFile",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "setDestinationFile",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "getDestinationFile",
+          "parameterTypes": []
+        },
+        {
+          "name": "getNSPrintInfo",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPrinterName",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPrinterTray",
+          "parameterTypes": []
+        },
+        {
+          "name": "getOutputBin",
+          "parameterTypes": []
+        },
+        {
+          "name": "setOutputBin",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setPrinterServiceFromNative",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "getSides",
+          "parameterTypes": []
+        },
+        {
+          "name": "setSides",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "cancelCheck",
+          "parameterTypes": []
+        },
+        {
+          "name": "printToPathGraphics",
+          "parameterTypes": [
+            "sun.print.PeekGraphics",
+            "java.awt.print.PrinterJob",
+            "java.awt.print.Printable",
+            "java.awt.print.PageFormat",
+            "int",
+            "long"
+          ]
+        },
+        {
+          "name": "getPageformatPrintablePeekgraphics",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "printAndGetPageFormatArea",
+          "parameterTypes": [
+            "java.awt.print.Printable",
+            "java.awt.Graphics",
+            "java.awt.print.PageFormat",
+            "int"
+          ]
+        },
+        {
+          "name": "detachPrintLoop",
+          "parameterTypes": [
+            "long",
+            "long"
+          ]
+        },
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CPrinterJobDialog",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Frame",
+            "sun.lwawt.macosx.CPrinterJob",
+            "java.awt.print.Pageable"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "fPageable"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CPrinterPageDialog",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Frame",
+            "sun.lwawt.macosx.CPrinterJob",
+            "java.awt.print.PageFormat",
+            "java.awt.print.Printable"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "fPage"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CTrayIcon",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "handleMouseEvent",
+          "parameterTypes": [
+            "sun.lwawt.macosx.NSEvent"
+          ]
+        },
+        {
+          "name": "getPopupMenuModel",
+          "parameterTypes": []
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.TrayIcon"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "target"
+        }
+      ]
+    },
+    {
+      "type": "sun.lwawt.macosx.CViewEmbeddedFrame",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "synthesizeWindowActivation",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "long"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "name": "isActive"
+        }
+      ]
+    },
+    {
+      "type": "sun.print.PeekGraphics",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "clip",
+          "parameterTypes": [
+            "java.awt.Shape"
+          ]
+        },
+        {
+          "name": "finalize",
+          "parameterTypes": []
+        },
+        {
+          "name": "transform",
+          "parameterTypes": [
+            "java.awt.geom.AffineTransform"
+          ]
+        },
+        {
+          "name": "dispose",
+          "parameterTypes": []
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.awt.Graphics2D",
+            "java.awt.print.PrinterJob"
+          ]
         }
       ]
     }
