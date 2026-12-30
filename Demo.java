@@ -12,6 +12,7 @@
 //DEPS io.github.beehive-lab:tornado-cutlass:8.3.0-jdk22plus
 //DEPS io.github.beehive-lab:tornado-mlx:8.3.0-jdk22plus
 //DEPS io.github.beehive-lab:tornado-nccl:8.3.0-jdk22plus
+//SOURCES src/main/java/faces/Bench.java
 //SOURCES src/main/java/faces/Emotion.java
 //SOURCES src/main/java/faces/Face.java
 //SOURCES src/main/java/faces/Learner.java
@@ -24,6 +25,8 @@
 //FILES META-INF/native-image/io.github.stratika/face-expressions/reachability-metadata.json=src/main/resources/META-INF/native-image/io.github.stratika/face-expressions/reachability-metadata.json
 //FILES META-INF/native-image/io.github.stratika/face-expressions/native-image.properties=src/main/resources/META-INF/native-image/io.github.stratika/face-expressions/native-image.properties
 //RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -Xmx3g -XX:MaxDirectMemorySize=6g
+//FILES META-INF/native-image/faces/reachability-metadata.json=src/main/resources/META-INF/native-image/faces/reachability-metadata.json
+//NATIVE_OPTIONS --no-fallback -H:+UnlockExperimentalVMOptions -H:+ForeignAPISupport --enable-native-access=ALL-UNNAMED -H:IncludeResources=face-expressions/.* --add-modules=jdk.unsupported,java.management,jdk.management
 
 /** Opens the demo with JBang: "jbang Demo.java". */
 public class Demo {

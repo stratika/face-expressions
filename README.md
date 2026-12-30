@@ -21,11 +21,47 @@ In a clone: `jbang Demo.java`, or, with Maven instead of [JBang](https://www.jba
 
 `mvn test` trains a network from nothing and checks what it learned.
 
+## As a native program
+
+With [GraalVM](https://www.graalvm.org) 25 as `GRAALVM_HOME`, JBang builds the app as one program with Native Image:
+
+```bash
+jbang --native face-expressions@stratika/face-expressions
+```
+
+In a copy of this repository: `jbang --native Demo.java`.
+
+It works on macOS (Metal) and Linux (CUDA). The label at the top right says whether the app runs as a native program or on the JVM.
+
+It does not learn faster: on the RTX 5080 Laptop a lesson took 3.3 s against 2.7 to 3.0 s on the JVM, though it was ready sooner (1.5 s against 2.6 s). TornadoVM still compiles the GPU code while it runs. What the program may use was recorded beforehand in `src/main/resources/META-INF/native-image`; a new kind of layer or a new part of the window has to be recorded again.
+
+## Compared with PyTorch
+
+`--bench` trains without the window and prints the times. `tools/pytorch_bench.py` does the same lesson in PyTorch: same faces, network, batch size, optimiser and learning rate. The random numbers differ, so the scores differ a little from start to start.
+
+```bash
+jbang Demo.java --bench 3 11 12 13
+```
+
+```bash
+python3 tools/pytorch_bench.py 3 11 12 13
+```
+
+| Apple M4 Pro, 4 starts | jitNN 0.3.0 (Metal) | PyTorch 2.14.1 (MPS) |
+|---|---|---|
+| Right after the lesson | 91.0 to 93.8% | 86.8 to 94.9% |
+| Lesson of 600 steps | 8.2 to 8.4 s | 8.5 to 8.9 s |
+| One step | 13.4 to 13.6 ms | 14.1 to 14.7 ms |
+| of which the network alone | 13.1 to 13.2 ms | 12.5 to 13.0 ms |
+
+About equal. PyTorch's network is a little faster; preparing the pictures costs it more, on the GPU, than jitNN's app needs on the processor. `torch.compile` made it slower here (28.5 s a lesson).
+
 ## How it works
 
 | Part | What it does |
 |---|---|
 | `Face` | reads the pictures, and moves, mirrors and relights them a little for training |
+| `Bench` | one lesson without the window, with the times |
 | `Learner` | the network (four convolution layers, 231,748 numbers), its training and its exams, with jitNN |
 | `School` | runs the learner on the one thread that uses the GPU |
 | `Window` | the wall, the curve and the buttons |

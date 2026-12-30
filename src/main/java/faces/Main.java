@@ -18,8 +18,8 @@ public final class Main {
     public static void main(String[] args) throws Exception {
         boolean nativeImage = nativeImage();
         if (nativeImage && System.getProperty("java.home") == null) {
-            // AWT stops if this is not set
-            System.setProperty("java.home", System.getProperty("java.io.tmpdir"));
+            // AWT stops if this is not set, and asks Linux for its fonts only if there is a "lib" in it
+            System.setProperty("java.home", "/usr");
         }
         if (nativeImage && System.getProperty("os.name").startsWith("Mac")) {
             nativeMac(args);
@@ -68,19 +68,29 @@ public final class Main {
 
     private static void open(String[] args) throws Exception {
         desktop();
+        boolean bench = args.length > 0 && args[0].equals("--bench");
+        if (bench) {
+            System.setProperty("java.awt.headless", "true");
+        }
         List<Face> faces;
         // Demo.java packs the faces into the program, so that it runs in any folder
         try (InputStream packed = Main.class.getResourceAsStream("/face-expressions/faces.zip")) {
-            if (args.length == 0 && packed != null) {
+            Path data = Path.of(args.length > 0 && !bench ? args[0] : "data/faces.zip");
+            if (packed != null && (args.length == 0 || bench)) {
                 faces = Face.load(packed);
-            } else {
-                Path data = Path.of(args.length > 0 ? args[0] : "data/faces.zip");
-                if (!Files.exists(data)) {
-                    System.err.println("No faces at " + data.toAbsolutePath() + ". README.md says how to make them.");
-                    System.exit(1);
-                }
+            } else if (Files.exists(data)) {
                 faces = Face.load(data);
+            } else {
+                System.err.println("No faces at " + data.toAbsolutePath() + ". README.md says how to make them.");
+                System.exit(1);
+                return;
             }
+        }
+        if (bench) {
+            for (int i = 1; i < Math.max(2, args.length); i++) {
+                Bench.run(faces, args.length > i ? Long.parseLong(args[i]) : 3);
+            }
+            System.exit(0);
         }
         SwingUtilities.invokeLater(() -> new Window(faces).setVisible(true));
     }

@@ -54,6 +54,7 @@ public final class Learner {
     private int step;
     private int until = LESSON;
     private List<Face> batch = List.of();
+    private long preparing;
 
     public Learner(List<Face> faces, long seed) {
         libraries();
@@ -105,6 +106,11 @@ public final class Learner {
         return step >= until;
     }
 
+    /** Nanoseconds the processor took to prepare the pictures of the last step; the rest of the step is the network. */
+    long preparing() {
+        return preparing;
+    }
+
     /** The faces of the last step. */
     public List<Face> batch() {
         return batch;
@@ -123,6 +129,7 @@ public final class Learner {
 
     /** Learns from one batch of faces, as many of each expression. */
     public void learn() {
+        long start = System.nanoTime();
         int one = 3 * Face.SEEN * Face.SEEN, n = Emotion.COUNT;
         float[] x = new float[BATCH * one], y = new float[BATCH * n];
         Face[] faces = new Face[BATCH];
@@ -142,6 +149,7 @@ public final class Learner {
         }
         long[] seeds = random.longs(BATCH).toArray();
         IntStream.range(0, BATCH).parallel().forEach(k -> faces[k].write(x, k * one, new Random(seeds[k])));
+        preparing = System.nanoTime() - start;
         // starts gently, then smaller and smaller changes
         float pace = Math.min(1, (step + 1) / 20f) * Math.max(.15f, 1 - (float) step / LESSON);
         adam.setLearningRate(RATE * pace);
