@@ -20,6 +20,9 @@
 //SOURCES src/main/java/faces/Window.java
 //FILES face-expressions/faces.zip=data/faces.zip
 //FILES face-expressions/LICENSES.md=LICENSES.md
+//FILES face-expressions/fontconfig.properties=src/main/resources/fontconfig.properties
+//FILES META-INF/native-image/io.github.stratika/face-expressions/reachability-metadata.json=src/main/resources/META-INF/native-image/io.github.stratika/face-expressions/reachability-metadata.json
+//FILES META-INF/native-image/io.github.stratika/face-expressions/native-image.properties=src/main/resources/META-INF/native-image/io.github.stratika/face-expressions/native-image.properties
 //RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -Xmx3g -XX:MaxDirectMemorySize=6g
 
 /** Opens the demo with JBang: "jbang Demo.java". */

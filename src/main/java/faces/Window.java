@@ -29,7 +29,8 @@ import javax.swing.SwingUtilities;
 
 /** The wall of unseen faces on the left, how the learning goes on the right. */
 final class Window extends JFrame {
-    private static final Color PAPER = new Color(0x16181D), CARD = new Color(0x20242C), INK = new Color(0xF1F3F6), SOFT = new Color(0xA9B1BD);
+    private static final Color PAPER = new Color(0x16181D), CARD = new Color(0x20242C), INK = new Color(0xF1F3F6), SOFT = new Color(0xA9B1BD),
+            ORANGE = new Color(0xFF9800), BLUE = new Color(0x4FC3F7);
     private static final int COLUMNS = 8, ROWS = 5;
 
     private final List<Face> asked;
@@ -79,6 +80,16 @@ final class Window extends JFrame {
         top.setBackground(PAPER);
         top.add(hint, BorderLayout.NORTH);
         top.add(buttons, BorderLayout.CENTER);
+        JLabel mode = new JLabel(Main.nativeImage() ? "native image mode" : "JVM mode");
+        mode.setOpaque(true);
+        mode.setBackground(Main.nativeImage() ? ORANGE : BLUE);
+        mode.setForeground(PAPER);
+        mode.setFont(mode.getFont().deriveFont(Font.BOLD, 13f));
+        mode.setBorder(BorderFactory.createEmptyBorder(5, 12, 5, 12));
+        JPanel corner = new JPanel(new FlowLayout(FlowLayout.RIGHT, 16, 8));
+        corner.setOpaque(false);
+        corner.add(mode);
+        top.add(corner, BorderLayout.EAST);
         JPanel all = new JPanel(new BorderLayout());
         all.setBackground(PAPER);
         all.add(top, BorderLayout.NORTH);
