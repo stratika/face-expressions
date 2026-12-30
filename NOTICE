@@ -1,0 +1,8 @@
+Live Faces
+Copyright 2026 the Live Faces authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). That covers the code and the documentation only.
+The faces in data/ and the picture in docs/ have a license of their own: see LICENSES.md.
+
+It uses jitNN, Copyright (c) 2026 Beestream Ltd.
+It uses TornadoVM, Copyright 2013-2026 APT Group, Department of Computer Science, The University of Manchester.

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>faces</groupId>
+  <artifactId>live-faces</artifactId>
+  <version>1.0</version>
+  <name>Live Faces</name>
+  <licenses>
+    <license><name>Apache License, Version 2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0.txt</url></license>
+  </licenses>
+  <properties>
+    <maven.compiler.release>25</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <tornadovm.version>8.3.0-jdk22plus</tornadovm.version>
+    <jitnn.version>0.3.0</jitnn.version>
+    <main>faces.Main</main>
+    <args></args>
+  </properties>
+  <dependencies>
+    <dependency><groupId>ai.beestream</groupId><artifactId>jitnn-nn</artifactId><version>${jitnn.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-runtime</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-drivers-metal</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-drivers-cuda</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-cublas</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-cudnn</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-cufft</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-cusparse</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-cutlass</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-mlx</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>io.github.beehive-lab</groupId><artifactId>tornado-nccl</artifactId><version>${tornadovm.version}</version></dependency>
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.13.4</version><scope>test</scope></dependency>
+  </dependencies>
+  <build>
+    <defaultGoal>compile exec:exec</defaultGoal>
+    <plugins>
+      <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.1</version></plugin>
+      <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.4</version></plugin>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.6.4</version>
+        <configuration>
+          <executable>${java.home}/bin/java</executable>
+          <commandlineArgs>--enable-native-access=ALL-UNNAMED -Xmx3g -XX:MaxDirectMemorySize=6g -cp %classpath ${main} ${args}</commandlineArgs>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

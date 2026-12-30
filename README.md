@@ -1,0 +1,52 @@
+# Live Faces
+
+Watch a neural network learn, from nothing, to tell what expression a face shows. It trains on your GPU while you look, in Java, with [jitNN](https://github.com/beestream-ai/jitNN) on [TornadoVM](https://www.tornadovm.org).
+
+![The app after ten seconds of training](docs/screenshot.png)
+
+- The wall shows faces the network has **never been shown**. The colour of each frame is its guess, ✓ or ✗ says whether the experts agree.
+- **Start training** starts the lesson: 600 steps, about 10 seconds on an Apple M4 Pro and 5 on an RTX 5080 Laptop. The score goes from about 30% (chance is 25%) to between 92% and 95%.
+- **Click a face** to say what it looks like. The network learns your answer at once, and that face no longer counts in the score.
+- **Forget everything** puts random numbers back in the network, so you can show it again.
+
+## Run it
+
+Needs JBang (which fetches Java 25 if needed) or Java 25 and Maven, and a GPU that TornadoVM supports. Tried on a Mac with an M4 Pro (Metal) and on Linux with an RTX 5080 Laptop (CUDA).
+
+```bash
+jbang livefaces@stratika/live-faces
+```
+
+In a clone: `jbang Demo.java`, or, with Maven instead of [JBang](https://www.jbang.dev), `mvn`.
+
+`mvn test` trains a network from nothing and checks what it learned.
+
+## How it works
+
+| Part | What it does |
+|---|---|
+| `Face` | reads the pictures, and moves, mirrors and relights them a little for training |
+| `Learner` | the network (four convolution layers, 231,748 numbers), its training and its exams, with jitNN |
+| `School` | runs the learner on the one thread that uses the GPU |
+| `Window` | the wall, the curve and the buttons |
+
+1,067 faces are for learning and 356 for the exam; no picture is in both.
+
+## What it does not do
+
+- It learns the expression a face **shows**, not what a person feels.
+- It knows four expressions: happy, surprised, disappointed and disgusted. They were chosen because they look different and the experts agree on them. With afraid and confused in their place it reached about 75%. Angry is missing because the experts agreed on only 53 of the 500 "angry" pictures.
+- Disgusted is the hardest (about 85% right), and has the fewest pictures (170).
+- It looks mostly at the face, but not only: with the middle of the picture hidden it still reached 61%, so hands and surroundings help.
+- The faces are computer-made, mostly dramatic close-ups. Expect worse results on ordinary photos; that was not tested.
+- It is a demo of training at runtime. Do not use it to judge people. The makers of the faces rule out use at work, in schools, for surveillance or in hiring.
+
+## About the faces
+
+- The makers of EmoNet-Face say that all of them are computer-made. A chance likeness to somebody real cannot be ruled out: open an issue, and the picture will be removed.
+- All were made as adults (20 to 80 years). Men, women, ages and ethnic groups are spread fairly evenly over the four expressions, but some groups have only a few disgusted faces.
+- Headscarves, turbans and other religious or traditional dress appear with every expression. The label is about the expression in one picture, never about a group.
+
+## Faces and licenses
+
+See [LICENSES.md](LICENSES.md). To make `data/faces.zip` again, see `tools/prepare.py`.

@@ -1,0 +1,30 @@
+///usr/bin/env jbang "$0" "$@" ; exit $?
+//JAVA 25
+//DESCRIPTION Watch a neural network learn expressions of faces, from nothing, on the GPU. jitNN, TornadoVM
+//DEPS ai.beestream:jitnn-nn:0.3.0
+//DEPS io.github.beehive-lab:tornado-runtime:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-metal:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-cuda:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cublas:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cudnn:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cufft:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cusparse:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cutlass:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-mlx:8.3.0-jdk22plus
+//DEPS io.github.beehive-lab:tornado-nccl:8.3.0-jdk22plus
+//SOURCES src/main/java/faces/Emotion.java
+//SOURCES src/main/java/faces/Face.java
+//SOURCES src/main/java/faces/Learner.java
+//SOURCES src/main/java/faces/Main.java
+//SOURCES src/main/java/faces/School.java
+//SOURCES src/main/java/faces/Window.java
+//FILES live-faces/faces.zip=data/faces.zip
+//FILES live-faces/LICENSES.md=LICENSES.md
+//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -Xmx3g -XX:MaxDirectMemorySize=6g
+
+/** Opens the demo with JBang: "jbang Demo.java". */
+public class Demo {
+    public static void main(String[] args) throws Exception {
+        faces.Main.main(args);
+    }
+}
