@@ -33,7 +33,7 @@ In a copy of this repository: `jbang --native Demo.java`.
 
 It works on macOS (Metal) and Linux (CUDA). The label at the top right says whether the app runs as a native program or on the JVM.
 
-It does not learn faster: on the RTX 5080 Laptop a lesson took 3.3 s against 2.7 to 3.0 s on the JVM, though it was ready sooner (1.5 s against 2.6 s). TornadoVM still compiles the GPU code while it runs. What the program may use was recorded beforehand in `src/main/resources/META-INF/native-image`; a new kind of layer or a new part of the window has to be recorded again.
+It does not learn faster: on the RTX 5080 Laptop a lesson took 3.4 s against 2.9 to 3.0 s on the JVM, though it was ready sooner (1.6 s against 2.6 to 2.9 s). TornadoVM still compiles the GPU code while it runs. What the program may use was recorded beforehand in `src/main/resources/META-INF/native-image`; a new kind of layer or a new part of the window has to be recorded again.
 
 ## Compared with PyTorch
 
@@ -54,7 +54,16 @@ python3 tools/pytorch_bench.py 3 11 12 13
 | One step | 13.4 to 13.6 ms | 14.1 to 14.7 ms |
 | of which the network alone | 13.1 to 13.2 ms | 12.5 to 13.0 ms |
 
-About equal. PyTorch's network is a little faster; preparing the pictures costs it more, on the GPU, than jitNN's app needs on the processor. `torch.compile` made it slower here (28.5 s a lesson).
+On the Mac they are about equal. PyTorch's network is a little faster; preparing the pictures costs it more, on the GPU, than jitNN's app needs on the processor. `torch.compile` made it slower here (28.5 s a lesson).
+
+| NVIDIA RTX 5080 Laptop, 4 starts | jitNN 0.3.0 (CUDA) | PyTorch 2.14.1 (CUDA 13.0) | PyTorch, `torch.compile`, 2 starts |
+|---|---|---|---|
+| Right after the lesson | 91.6 to 93.8% | 91.0 to 94.9% | 93.0 to 93.8% |
+| Lesson of 600 steps | 2.9 to 3.0 s | 2.0 s | 1.7 to 1.8 s |
+| One step | 4.3 to 4.4 ms | 3.2 to 3.3 ms | 2.7 to 2.9 ms |
+| of which the network alone | 3.2 to 3.5 ms | 3.2 ms | 2.7 ms |
+
+On the NVIDIA GPU PyTorch needs about a third less time for the whole lesson. The networks themselves take nearly the same time; most of the difference is that the app prepares its pictures on the processor (about 1 ms a step) and the PyTorch version on the GPU. jitNN used its own generated convolutions here, PyTorch NVIDIA's cuDNN.
 
 ## How it works
 
