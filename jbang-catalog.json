@@ -2,7 +2,7 @@
   "catalogs": {},
   "aliases": {
     "face-expressions": {
-      "script-ref": "https://github.com/stratika/face-expressions/blob/358253eeda1452c51a9ed013aeba2bc48483c0ac/Demo.java",
+      "script-ref": "https://github.com/stratika/face-expressions/blob/079c6d2e3f9cd9cb5bb7fa7130aafd402b62b035/Demo.java",
       "description": "Watch a neural network learn expressions of faces, from nothing, on your GPU. jitNN, TornadoVM"
     }
   },
