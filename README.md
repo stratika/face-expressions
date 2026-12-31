@@ -75,7 +75,23 @@ On the RTX 4090 PyTorch needs about half the time. Part of the difference is tha
 | `School` | runs the learner on the one thread that uses the GPU |
 | `Window` | the wall, the curve and the buttons |
 
-1,067 faces are for learning and 356 for the exam; no picture is in both.
+### Which faces are for what
+
+Of the 1,423 faces, 1,067 are for learning and 356 for the exam; no picture is in both.
+
+| Expression | Learning | Exam | Total |
+|---|---|---|---|
+| Happy | 335 | 115 | 450 |
+| Disappointed | 317 | 116 | 433 |
+| Surprised | 280 | 90 | 370 |
+| Disgusted | 135 | 35 | 170 |
+| **Total** | **1,067** | **356** | **1,423** |
+
+- **Learning:** each of the 600 steps uses 64 faces, 16 of each expression: 38,400 looks, about 36 for each face on average. Every time the picture is moved, resized, mirrored and relit a little.
+- **Exam:** the score is the share of the exam faces that the network guesses right. With only 35 disgusted faces, each of them changes that expression's score by almost 3 points.
+- **The wall** shows 40 of the exam faces at a time; "Show other faces" shows the next ones. The score is about all of them, not only those on the wall.
+- **"Learned from last"** shows faces for learning, from the latest step.
+- **A face you teach** stays on the wall, but from then on it is for learning and no longer counts in the score.
 
 ## What it does not do
 
